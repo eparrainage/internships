@@ -1,12 +1,12 @@
 {
  "page": "internships",
- "count": 360,
- "new": 75,
- "updated": "2026-12-05",
+ "count": 366,
+ "new": 55,
+ "updated": "2026-12-06",
  "by": {
   "region": {
    "morocco": 25,
-   "europe": 213,
+   "europe": 219,
    "north_america": 107,
    "asia_oceania": 4,
    "middle_east_africa": 1,
@@ -14,18 +14,18 @@
    "other": 9
   },
   "topic": {
-   "ai": 159,
+   "ai": 160,
    "ml": 50,
-   "data": 139,
+   "data": 141,
    "cloud": 43,
    "devops": 34,
    "cybersecurity": 8,
-   "other": 102
+   "other": 106
   },
   "kind": {
    "pfe": 70,
    "research": 22,
-   "internship": 268
+   "internship": 274
   }
  }
 }
