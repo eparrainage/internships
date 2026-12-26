@@ -1,12 +1,12 @@
 {
  "page": "internships",
- "count": 886,
- "new": 85,
+ "count": 887,
+ "new": 86,
  "updated": "2026-12-26",
  "by": {
   "region": {
    "morocco": 200,
-   "europe": 543,
+   "europe": 544,
    "north_america": 116,
    "asia_oceania": 10,
    "middle_east_africa": 2,
@@ -21,12 +21,12 @@
    "devops": 92,
    "devsecops": 5,
    "cybersecurity": 48,
-   "other": 279
+   "other": 280
   },
   "kind": {
    "pfe": 217,
    "research": 37,
-   "internship": 632
+   "internship": 633
   }
  }
 }
